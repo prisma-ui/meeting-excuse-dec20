@@ -1,7 +1,8 @@
 import os
 
-LINE = "Sorry, I prepared so thoroughly that I attended this meeting "
-LINE += "in my head yesterday and skipped the real one."
+SETUP = "Sorry, I rehearsed this meeting so thoroughly in my head yesterday "
+PUNCHLINE = "that I thought I'd already attended the real one."
+LINE = SETUP + PUNCHLINE
 
 
 def main():
